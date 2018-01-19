@@ -4,7 +4,7 @@ Response from server to update client of the result of the newGame Request
 |:--:|:--:| 
 | Event Name | "gameCreated" |
 | EventObject | {result: "OK", type:"gameCreate", data: <Object>} |
-| Responding To Request | "createGame" |
+| Responding To Request | ["createGame"](https://github.com/Marcamillian/WebSocketGameSessions/wiki/createGame) |
 
 ## Event Object
 
