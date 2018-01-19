@@ -27,9 +27,5 @@ To catch these events use ws.on(<eventName>, dataObject)
 
 ## Error messages
 If the action requested fails the data object sent back will take the format of
-    {
-        result: "failed",
-        type: <emittedEventName>,
-        message: <String describing the error>
-    }
 
+`{result: "failed",type: <emittedEventName>,message: <String describing the error>}`
