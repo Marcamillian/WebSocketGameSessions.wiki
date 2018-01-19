@@ -12,7 +12,7 @@ Response from server to update client of the result of the joinGame Request
 
 ### Success case data: \<Object\>
 
-`{"gameState": {} }`
+`{"gameState": String }`
 
 In the successful case the data in the object is the complete gameState. The structure of the gameState is shown here - [TODO: add this in when page created]
 
