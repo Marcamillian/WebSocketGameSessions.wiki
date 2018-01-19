@@ -1,6 +1,6 @@
 # Client -> Server Events
 
-Use ws.emit(<eventName>, dataObject) to make changes on the server end.
+Use ws.emit(\<eventName\>, dataObject) to make changes on the server end.
 
 - [createGame](https://github.com/Marcamillian/WebSocketGameSessions/wiki/createGame)
 - [joinGame](https://github.com/Marcamillian/WebSocketGameSessions/wiki/joinGame)
@@ -14,7 +14,7 @@ Use ws.emit(<eventName>, dataObject) to make changes on the server end.
 # Server -> Client Events
 
 These events are sent back to the client after a call has been made.
-To catch these events use ws.on(<eventName>, dataObject)
+To catch these events use ws.on(\<eventName\>, dataObject)
 
 - updateGameState
 - [gameCreated](https://github.com/Marcamillian/WebSocketGameSessions/wiki/gameCreated)
