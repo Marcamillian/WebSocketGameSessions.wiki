@@ -3,9 +3,9 @@
 Use ws.emit(<eventName>, dataObject) to make changes on the server end.
 
 - [createGame](https://github.com/Marcamillian/WebSocketGameSessions/wiki/createGame)
-- joinGame
+- [joinGame](https://github.com/Marcamillian/WebSocketGameSessions/wiki/joinGame)
 - getGameState
-- leaveGame
+- [leaveGame](https://github.com/Marcamillian/WebSocketGameSessions/wiki/leaveGame)
 - ready
 - selectPlayer
 - vote
@@ -19,8 +19,8 @@ To catch these events use ws.on(<eventName>, dataObject)
 - updateGameState
 - [gameCreated](https://github.com/Marcamillian/WebSocketGameSessions/wiki/gameCreated)
 - sendGameState
-- gameJoined
-- gameLeft
+- [gameJoined](https://github.com/Marcamillian/WebSocketGameSessions/wiki/gameJoined)
+- [gameLeft](https://github.com/Marcamillian/WebSocketGameSessions/wiki/gameLeft)
 - playerSelected
 - voteRegistered
 - policyDiscarded
