@@ -6,7 +6,7 @@ Response from server to update client of the result of the leaveGame Request
 | Info  | Value |
 |:--:|:--:| 
 | Event Name | "gameLeft" |
-| EventObject | {result: "OK", type:"gameCreate", data: \<Object\>} |
+| EventObject | {result: "OK", type:"leaveGame", data: \<Object\>} |
 | Responding To Request | ["leaveGame"](https://github.com/Marcamillian/WebSocketGameSessions/wiki/leaveGame) |
 
 ## Event Object
