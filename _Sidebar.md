@@ -10,7 +10,6 @@
 - Server -> Client
     - updateGameState
     - [gameCreated](https://github.com/Marcamillian/WebSocketGameSessions/wiki/gameCreated)
-    - sendGameState
     - [gameJoined](https://github.com/Marcamillian/WebSocketGameSessions/wiki/gameJoined)
     - [gameLeft](https://github.com/Marcamillian/WebSocketGameSessions/wiki/gameLeft)
     - [playerSelected](https://github.com/Marcamillian/WebSocketGameSessions/wiki/playerSelected)
