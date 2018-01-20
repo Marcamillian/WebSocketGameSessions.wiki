@@ -4,7 +4,6 @@ Use ws.emit(\<eventName\>, dataObject) to make changes on the server end.
 
 - [createGame](https://github.com/Marcamillian/WebSocketGameSessions/wiki/createGame)
 - [joinGame](https://github.com/Marcamillian/WebSocketGameSessions/wiki/joinGame)
-- getGameState
 - [leaveGame](https://github.com/Marcamillian/WebSocketGameSessions/wiki/leaveGame)
 - [readyUp](https://github.com/Marcamillian/WebSocketGameSessions/wiki/readyUp)
 - [selectPlayer](https://github.com/Marcamillian/WebSocketGameSessions/wiki/selectPlayer)
