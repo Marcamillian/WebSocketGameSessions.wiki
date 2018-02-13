@@ -16,4 +16,4 @@
     - [voteRegistered](https://github.com/Marcamillian/WebSocketGameSessions/wiki/voteRegistered)
     - [policyDiscarded](https://github.com/Marcamillian/WebSocketGameSessions/wiki/policyDiscarded)
 
-- [Heroku Deployment](https://github.com/Marcamillian/WebSocketGameSessions/wiki/herokuDeploy)
+- [Heroku Deployment](https://github.com/Marcamillian/WebSocketGameSessions/wiki/Heroku-Deploy)
