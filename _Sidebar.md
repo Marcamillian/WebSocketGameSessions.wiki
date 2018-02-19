@@ -8,7 +8,7 @@
     - [castVote](https://github.com/Marcamillian/WebSocketGameSessions/wiki/castVote)
     - [discardPolicy](https://github.com/Marcamillian/WebSocketGameSessions/wiki/discardPolicy)
 - Server -> Client
-    - updateGameState
+    - [updateGameState](https://github.com/Marcamillian/WebSocketGameSessions/wiki/updateGameState)
     - [gameCreated](https://github.com/Marcamillian/WebSocketGameSessions/wiki/gameCreated)
     - [gameJoined](https://github.com/Marcamillian/WebSocketGameSessions/wiki/gameJoined)
     - [gameLeft](https://github.com/Marcamillian/WebSocketGameSessions/wiki/gameLeft)
