@@ -7,7 +7,7 @@ Object describing all of the public information in the game. Display various par
     players: Array[PlayerObject],
     voteFailTrack: Array[Boolean],
     policyTrackFascist: Array[Boolean],
-    polictTrackLiberal: Array[Boolean]
+    policyTrackLiberal: Array[Boolean]
 }
 ```
 
