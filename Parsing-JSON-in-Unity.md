@@ -69,10 +69,17 @@ NB - The string containing the full string for scenario a) Should be this (altho
 "{"gameRef":"06lt","gameState":{"players":[{"playerName":"Ca2","president":true,"chancellor":false,"ready":true,"prevGov":false,"proposedChancellor":false},{"playerName":"Ca1","president":false,"chancellor":false,"ready":true,"prevGov":false,"proposedChancellor":true},{"playerName":"Cr2","president":false,"chancellor":false,"ready":true,"prevGov":false,"proposedChancellor":false},{"playerName":"Cr1","president":false,"chancellor":false,"ready":true,"prevGov":false,"proposedChancellor":false},{"playerName":"F","president":false,"chancellor":false,"ready":true,"prevGov":false,"proposedChancellor":false}],"gamePhase":"election","voteFailTrack":[false,false,false],"policyTrackFascist":[false,false,false,false,false,false],"policyTrackLiberal":[false,false,false,false,false]},"privateInfo":{"playerName":"Cr1","character":"fascist","alignment":"fascist","teamMates":["Ca1","Cr1"]}}"
 ```
 
+---
 
 
 
-### === Update 02/03/18 === ###
+
+
+
+
+
+
+# === Update 02/03/18 === #
 
 
 
