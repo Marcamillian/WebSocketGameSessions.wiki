@@ -74,4 +74,103 @@ NB - The string containing the full string for scenario a) Should be this (altho
 "{"gameRef":"06lt","gameState":{"players":[{"playerName":"Ca2","president":true,"chancellor":false,"ready":true,"prevGov":false,"proposedChancellor":false},{"playerName":"Ca1","president":false,"chancellor":false,"ready":true,"prevGov":false,"proposedChancellor":true},{"playerName":"Cr2","president":false,"chancellor":false,"ready":true,"prevGov":false,"proposedChancellor":false},{"playerName":"Cr1","president":false,"chancellor":false,"ready":true,"prevGov":false,"proposedChancellor":false},{"playerName":"F","president":false,"chancellor":false,"ready":true,"prevGov":false,"proposedChancellor":false}],"gamePhase":"election","voteFailTrack":[false,false,false],"policyTrackFascist":[false,false,false,false,false,false],"policyTrackLiberal":[false,false,false,false,false]},"privateInfo":{"playerName":"Cr1","character":"fascist","alignment":"fascist","teamMates":["Ca1","Cr1"]}}"
 ```
 
+=== Update 02/03/18 ===
+
+To handle the whole string coming from the event I chad to create a couple of extra classes
+- EventResponseJSON - To handle the top level response containing the result, type and data objects
+- EventDataJSON - To handle the data object referenced above. This could contain gameState/PrivateInfo/GameRef OR internalError/ErrorMessage if the call failed. The game values will be undefined if it fails and via versa
+- PrivateInfoJSON - To handle the information that is only sent for the clients eyes (role info etc.)
+
+My thinking was that once you have this object you can check to see
+- if the "result" was OK - then access the game values
+- if the "result" was failed you can print out the error messages
+
+##New Classes
+```
+[Serializable]
+public class PrivateInfoJSON
+{
+	public string playerName;
+	public string character;
+	public string alignment;
+	public string[] teamMates;
+	public string[] policyHand;
+
+	public static PrivateInfoJSON CreateFromJSON(string data)
+	{
+		return JsonUtility.FromJson<PrivateInfoJSON> (data);
+	}
+}
+
+[Serializable]
+public class EventResponseJSON
+{
+	public string result;
+	public string type;
+	public EventDataJSON data;
+
+	public static EventResponseJSON CreateFromJSON(string data)
+	{
+		return JsonUtility.FromJson<EventResponseJSON>(data);
+	}
+}
+
+[Serializable]
+public class EventDataJSON
+{
+	public string gameRef;
+	public GameStateJSON gameState;
+	public PrivateInfoJSON privateInfo;
+	public string errorMessage;
+	public string internalMessage;
+
+	public static EventDataJSON CreateFromJSON(string data)
+	{
+		return JsonUtility.FromJson<EventDataJSON> (data);
+	}
+}
+
+```
+
+##Implementing call
+
+The call to grab the object should be like this - 
+```
+EventResponseJSON testEventResponse = EventResponseJSON.CreateFromJSON(eventString);
+```
+
+##Test String
+
+This was the test string that I was using - (I found out how to do multi-line - you can use + at the end and then go to next line)
+```
+private string eventString = "{" +
+		"\"result\":\"OK\"," +
+		"\"type\": \"updateGameState\"," +
+		"\"data\":{" +
+			"\"gameRef\":\"06lt\","+
+			"\"gameState\":{"+
+				"\"players\":[" +
+					"{\"playerName\":\"Ca2\",\"president\":true,\"chancellor\":false,\"ready\":true,\"prevGov\":false,\"proposedChancellor\":false}," +
+					"{\"playerName\":\"Ca1\",\"president\":false,\"chancellor\":false,\"ready\":true,\"prevGov\":false,\"proposedChancellor\":true}," +
+					"{\"playerName\":\"Cr2\",\"president\":false,\"chancellor\":false,\"ready\":true,\"prevGov\":false,\"proposedChancellor\":false}," +
+					"{\"playerName\":\"Cr1\",\"president\":false,\"chancellor\":false,\"ready\":true,\"prevGov\":false,\"proposedChancellor\":false}," +
+					"{\"playerName\":\"F\",\"president\":false,\"chancellor\":false,\"ready\":true,\"prevGov\":false,\"proposedChancellor\":false}" +
+				"]," +
+				"\"gamePhase\":\"election\"," +
+				"\"voteFailTrack\":[false,false,false]," +
+				"\"policyTrackFascist\":[false,false,false,false,false,false]," +
+				"\"policyTrackLiberal\":[false,false,false,false,false]" +
+			"},"+
+			"\"privateInfo\":{"+
+				"\"playerName\":\"Ca1\","+
+				"\"character\":\"Hitler\"," +
+				"\"alignment\":\"Fascist\"," +
+				"\"teamMates\":[\"Ca2\"]," +
+				"\"policyHand\":[\"liberal\", \"fascist\"]" +
+			"}" +
+		"}" +
+	"}";
+```
+
+
 
