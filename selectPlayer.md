@@ -3,8 +3,8 @@ Requests that the named player be selected for government.
 
 | Info  | Value |
 |:--:|:--:| 
-| Event Name | "createGame" |
-| EventObject | {"targetPlayer": String} |
+| Event Name | "selectPlayer" |
+| EventObject | {"targetPlayerName": String} |
 | Response Event | ["playerSelected"](https://github.com/Marcamillian/WebSocketGameSessions/wiki/playerSelected) |
 
 
