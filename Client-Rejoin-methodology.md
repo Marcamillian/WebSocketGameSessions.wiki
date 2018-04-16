@@ -20,4 +20,4 @@ Use the persistent userId to see if that player is in a game. If they are - broa
 
 ## Solution for socket.io
 
-- see if the req object exists in socket.io
+- see if the req object exists in socket.io _ NEED SESSIONS FROM EXPRESS - might need a library
