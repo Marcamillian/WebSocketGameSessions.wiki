@@ -2,6 +2,7 @@
 - Client -> Server
     - [createGame](https://github.com/Marcamillian/WebSocketGameSessions/wiki/createGame)
     - [joinGame](https://github.com/Marcamillian/WebSocketGameSessions/wiki/joinGame)
+    - [joinSpectator](https://github.com/Marcamillian/WebSocketGameSessions/wiki/joinSpectator)
     - [leaveGame](https://github.com/Marcamillian/WebSocketGameSessions/wiki/leaveGame)
     - [readyUp](https://github.com/Marcamillian/WebSocketGameSessions/wiki/readyUp)
     - [selectPlayer](https://github.com/Marcamillian/WebSocketGameSessions/wiki/selectPlayer)
@@ -9,8 +10,10 @@
     - [discardPolicy](https://github.com/Marcamillian/WebSocketGameSessions/wiki/discardPolicy)
 - Server -> Client
     - [updateGameState](https://github.com/Marcamillian/WebSocketGameSessions/wiki/updateGameState)
+    - [updateSpectator](https://github.com/Marcamillian/WebSocketGameSessions/wiki/updateSpectator)
     - [gameCreated](https://github.com/Marcamillian/WebSocketGameSessions/wiki/gameCreated)
     - [gameJoined](https://github.com/Marcamillian/WebSocketGameSessions/wiki/gameJoined)
+    - [spectatorJoined](https://github.com/Marcamillian/WebSocketGameSessions/wiki/spectatorJoined)
     - [gameLeft](https://github.com/Marcamillian/WebSocketGameSessions/wiki/gameLeft)
     - [playerSelected](https://github.com/Marcamillian/WebSocketGameSessions/wiki/playerSelected)
     - [voteRegistered](https://github.com/Marcamillian/WebSocketGameSessions/wiki/voteRegistered)
