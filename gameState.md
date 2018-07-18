@@ -31,7 +31,7 @@ Object describing all of the public information in the game. Display various par
 **policyTrackFascist / policyTrackLiberal** - both tracks of different length (depending on number of players) representing the policies that have been passed on either side.
 
 
-** powerActive ** - A string representing the power that is active if in the power phase. The Strings for the powers are as follows
+**powerActive** - A string representing the power that is active if in the power phase. The Strings for the powers are as follows
 - "no-power" - no power is active
 - "top-3-cards" - president gets to look at the top 3 cards of the policy deck
 - "kill" - president gets to kill one of the players
