@@ -30,7 +30,8 @@ gameRef: 4 character alphanumeric String to identify the game on either end
       "ready": Boolean,
       "prevGov":Boolean,
       "proposedChancellor":Boolean,
-      "voteCast": Boolean/undefined
+      "voteCast": Boolean/undefined,
+      "alive": Boolean
     }],
     "voteFailTrack": Array[Boolean],
     "policyTrackFascist": Array[Boolean],
