@@ -10,7 +10,8 @@ Object describing the public information about the players.
     ready: Boolean,
     prevGov: Boolean,
     proposedChancellor: Boolean,
-    voteCast: Boolean OR undefined
+    voteCast: Boolean OR undefined,
+    alive: Boolean
 }
 ```
 
@@ -27,3 +28,5 @@ Object describing the public information about the players.
 **prevGov** - Boolean saying if the player was in a previously successful government
 
 **voteCast** - Boolean to show which way the player has voted true= Ja, false=Nein, undefined= not voted yet
+
+**alive** - Boolean indicating whether the player is alive or not
